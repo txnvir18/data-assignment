@@ -1,0 +1,101 @@
+﻿Footballer Name,Age,Gender,Current Team,Nationality,Playing Position
+Tyler Adams,27,Male, Bournemouth,American,Midfielder
+David Brooks,29,Male, Bournemouth,Welsh,Midfielder
+Ryan Christie,31,Male, Bournemouth,Scottish,Midfielder
+Lewis Cook,29,Male, Bournemouth,English,Midfielder
+Evanilson,26,Male, Bournemouth,Brazilian,Forward
+Bukayo Saka,25,Male,Arsenal,English,Forward
+Declan Rice,27,Male,Arsenal,English,Midfielder
+Martin Odegaard,27,Male,Arsenal,Norwegian,Midfielder
+William Saliba,25,Male,Arsenal,French,Defender
+Viktor Gyokeres,28,Male,Arsenal,Swedish,Forward
+Ross Barkley,32,Male,Aston Villa,English,Midfielder
+Matty Cash,29,Male,Aston Villa,Polish,Defender
+Pau Torres,29,Male,Aston Villa,Spanish,Defender
+Boubacar Kamara,27,Male,Aston Villa,French,Midfielder
+Amadou Onana,25,Male,Aston Villa,Belgian,Midfielder
+Caoimhin Kelleher,28,Male,Brentford,Irish,Goalkeeper
+Rico Henry,29,Male,Brentford,English,Defender
+Aaron Hickey,24,Male,Brentford,Scottish,Defender
+Mathias Jensen,30,Male,Brentford,Danish,Midfielder
+Kevin Schade,25,Male,Brentford,German,Forward
+Lewis Dunk,35,Male,Brighton,English,Defender
+Kaoru Mitoma,29,Male,Brighton,Japanese,Forward
+Yankuba Minteh,22,Male,Brighton,Gambian,Forward
+Georginio Rutter,24,Male,Brighton ,French,Forward
+Bart Verbruggen,24,Male,Brighton ,Dutch,Goalkeeper
+Cole Palmer,24,Male,Chelsea,English,Forward
+Reece James,26,Male,Chelsea,English,Defender
+Moises Caicedo,25,Male,Chelsea,Ecuadorian,Midfielder
+Wesley Fofana,25,Male,Chelsea,French,Defender
+Pedro Neto,26,Male,Chelsea,Portuguese,Forward
+Ben Wilson,34,Male,Coventry City,English,Goalkeeper
+Josh Eccles,26,Male,Coventry City,English,Midfielder
+Matt Grimes,31,Male,Coventry City,English,Midfielder
+Gustavo Hamer,29,Male,Coventry City,Brazilian,Midfielder
+Haji Wright,28,Male,Coventry City,American,Forward
+Dean Henderson,29,Male,Crystal Palace,English,Goalkeeper
+Daichi Kamada,30,Male,Crystal Palace,Japanese,Midfielder
+Jean-Philippe Mateta,29,Male,Crystal Palace,French,Forward
+Tyrick Mitchell,27,Male,Crystal Palace,English,Defender
+Ismaila Sarr,28,Male,Crystal Palace,Senegalese,Forward
+Jordan Pickford,32,Male,Everton,English,Goalkeeper
+Jarrad Branthwaite,24,Male,Everton,English,Defender
+Kiernan Dewsbury-Hall,28,Male,Everton,English,Midfielder
+Jack Grealish,31,Male,Everton,English,Forward
+James Tarkowski,34,Male,Everton,English,Defender
+Joachim Andersen,30,Male,Fulham,Danish,Defender
+Calvin Bassey,26,Male,Fulham,Nigerian,Defender
+Sander Berge,28,Male,Fulham,Norwegian,Midfielder
+Alex Iwobi,30,Male,Fulham,Nigerian,Midfielder
+Bernd Leno,34,Male,Fulham,German,Goalkeeper
+Semi Ajayi,33,Male,Hull City,Nigerian,Defender
+Mohamed Belloumi,24,Male,Hull City,Algerian,Forward
+Lewie Coyle,31,Male,Hull City,English,Defender
+Ryan Giles,26,Male,Hull City,English,Defender
+Oliver McBurnie,30,Male,Hull City,Scottish,Forward
+Chuba Akpom,30,Male,Ipswich Town,English,Forward
+Jack Clarke,25,Male,Ipswich Town,English,Forward
+Leif Davis,26,Male,Ipswich Town,English,Defender
+Julio Enciso,22,Male,Ipswich Town,Paraguayan,Forward
+Darnell Furlong,31,Male,Ipswich Town,English,Defender
+Brenden Aaronson,25,Male,Leeds United,American,Midfielder
+Ethan Ampadu,26,Male,Leeds United,Welsh,Midfielder
+Dominic Calvert-Lewin,29,Male,Leeds United,English,Forward
+Daniel James,29,Male,Leeds United,Welsh,Forward
+Sean Longstaff,29,Male,Leeds United,English,Midfielder
+Alisson Becker,34,Male,Liverpool,Brazilian,Goalkeeper
+Cody Gakpo,27,Male,Liverpool,Dutch,Forward
+Alexander Isak,27,Male,Liverpool,Swedish,Forward
+Dominik Szoboszlai,25,Male,Liverpool,Hungarian,Midfielder
+Virgil van Dijk,35,Male,Liverpool,Dutch,Defender
+Jeremy Doku,24,Male,Manchester City,Belgian,Forward
+Gianluigi Donnarumma,27,Male,Manchester City,Italian,Goalkeeper
+Phil Foden,26,Male,Manchester City,English,Midfielder
+Erling Haaland,26,Male,Manchester City,Norwegian,Forward
+Ruben Dias,29,Male,Manchester City,Portuguese,Defender
+Amad Diallo,24,Male,Manchester United,Ivorian,Forward
+Bruno Fernandes,32,Male,Manchester United,Portuguese,Midfielder
+Matheus Cunha,27,Male,Manchester United,Brazilian,Forward
+Lisandro Martinez,28,Male,Manchester United,Argentine,Defender
+Benjamin Sesko,23,Male,Manchester United,Slovenian,Forward
+Sven Botman,26,Male,Newcastle United,Dutch,Defender
+Anthony Elanga,24,Male,Newcastle United,Swedish,Forward
+Harvey Barnes,28,Male,Newcastle United,English,Forward
+Nick Pope,34,Male,Newcastle United,English,Goalkeeper
+Yoane Wissa,30,Male,Newcastle United,DR Congolese,Forward
+Ola Aina,30,Male,Nottingham Forest,Nigerian,Defender
+Morgan Gibbs-White,26,Male,Nottingham Forest,English,Midfielder
+Callum Hudson-Odoi,25,Male,Nottingham Forest,English,Forward
+Murillo,24,Male,Nottingham Forest,Brazilian,Defender
+Chris Wood,35,Male,Nottingham Forest,New Zealander,Forward
+Granit Xhaka,34,Male,Sunderland,Swiss,Midfielder
+Brian Brobbey,24,Male,Sunderland,Dutch,Forward
+Wilson Isidor,26,Male,Sunderland,French,Forward
+Enzo Le Fee,26,Male,Sunderland,French,Midfielder
+Chris Rigg,19,Male,Sunderland,English,Midfielder
+Rodrigo Bentancur,29,Male,Tottenham Hotspur,Uruguayan,Midfielder
+Mohammed Kudus,26,Male,Tottenham Hotspur,Ghanaian,Forward
+James Maddison,30,Male,Tottenham Hotspur,English,Midfielder
+Xavi Simons,23,Male,Tottenham Hotspur,Dutch,Midfielder
+Micky van de Ven,25,Male,Tottenham Hotspur,Dutch,Defender
